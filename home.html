@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahindra Blossom - Home of Positive Energy</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Fixed Footer CTA</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -14,263 +13,116 @@
         }
 
         body {
-            font-family: 'Inter', sans-serif;
-            overflow-x: hidden;
+            font-family: Arial, sans-serif;
+            padding-bottom: 60px;
         }
 
-        .hero-section {
-            position: relative;
-            min-height: 100vh;
-            background: url('Imgs/Building.png') center/cover no-repeat;
-            color: white;
-            padding: 20px;
+        .demo-content {
+            min-height: 150vh;
+            padding: 2rem;
         }
 
-        .hero-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
+        .fixed-footer {
+            position: fixed;
+            bottom: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.65);
-            z-index: 1;
+            right: 0;
+            background: #f5f5f5;
+            border-top: 1px solid #e0e0e0;
+            z-index: 1000;
         }
 
-        .header {
-            position: relative;
-            z-index: 10;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .logo {
-            height: 40px;
-            object-fit: contain;
-        }
-
-        .call-button {
-            background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%);
-            border: none;
-            padding: 12px 32px;
-            border-radius: 50px;
-            color: white;
-            font-weight: 600;
-            font-size: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(255, 82, 82, 0.4);
-        }
-
-        .call-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(255, 82, 82, 0.5);
-        }
-
-        .phone-icon {
-            width: 18px;
-            height: 18px;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 10;
-            max-width: 1400px;
-            margin: 60px auto 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 60px;
-        }
-
-        .left-content {
-            flex: 1;
-            max-width: 550px;
-        }
-
-        .title {
-            font-family: 'Playfair Display', serif;
-            font-size: 72px;
-            font-weight: 500;
-            line-height: 1;
-            margin-bottom: 10px;
-        }
-
-        .mahindra {
-            color: #ff5252;
-            display: block;
-        }
-
-        .blossom {
-            color: white;
-            display: block;
-        }
-
-        .tagline {
-            font-size: 16px;
-            font-style: italic;
-            letter-spacing: 3px;
-            margin: 15px 0 25px;
-            font-weight: 300;
-        }
-
-        .description {
-            font-size: 18px;
-            margin-bottom: 25px;
-            line-height: 1.6;
-            font-weight: 400;
-        }
-
-        .price-tag {
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            padding: 12px 35px;
-            border-radius: 8px;
-            display: inline-flex;
-            align-items: baseline;
-            gap: 8px;
-            margin-bottom: 50px;
-        }
-
-        .amount {
-            font-size: 28px;
-            font-weight: 700;
-        }
-
-        .price-tag .text {
-            font-size: 16px;
-            font-weight: 400;
-            opacity: 0.9;
-        }
-
-        .features {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .features li {
-            font-size: 17px;
-            padding: 14px 0;
-            position: relative;
-            padding-left: 35px;
-            font-weight: 400;
-            line-height: 1.5;
-        }
-
-        .features li::before {
-            content: '🏵️';
-            position: absolute;
-            left: 0;
-            font-size: 20px;
-        }
-
-        .right-content {
-            flex: 0 0 auto;
+        .footer-container {
             display: flex;
             justify-content: center;
             align-items: center;
+            gap: 0;
+            max-width: 100%;
+            margin: 0 auto;
         }
 
-        .door-image {
-            max-width: 450px;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
+        .footer-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            background: transparent;
         }
 
-        @media (max-width: 992px) {
-            .hero-content {
+        .btn-book {
+            background: #e63946;
+            color: #ffffff;
+            gap: 8px;
+        }
+
+        .phone-section {
+            background: #ffffff;
+            color: #333;
+            gap: 8px;
+            padding: 12px 30px;
+        }
+
+        .btn-download {
+            background: #e63946;
+            color: #ffffff;
+            gap: 8px;
+        }
+
+        .icon-clock::before {
+            content: "⏰";
+            font-size: 16px;
+        }
+
+        .icon-phone::before {
+            content: "☎";
+            font-size: 16px;
+        }
+
+        .icon-download::before {
+            content: "⬇";
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
                 flex-direction: column;
-                text-align: center;
-                gap: 40px;
             }
 
-            .left-content {
-                max-width: 100%;
-            }
-
-            .title {
-                font-size: 56px;
-            }
-
-            .features li {
-                text-align: left;
-            }
-
-            .door-image {
-                max-width: 350px;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .title {
-                font-size: 48px;
-            }
-
-            .call-button {
-                padding: 10px 24px;
-                font-size: 14px;
-            }
-
-            .door-image {
-                max-width: 280px;
-            }
-
-            .features li {
-                font-size: 15px;
+            .footer-item {
+                width: 100%;
             }
         }
     </style>
 </head>
 <body>
-    <div class="hero-section">
-        <header class="header">
-            <img src="Imgs/logo.png" alt="Mahindra Lifespaces Logo" class="logo">
-            <button class="call-button">
-                <img src="Imgs/phone-call.png" alt="Phone Icon" class="phone-icon">
-                +91 8888888888
+    <div class="demo-content">
+        <h1>Scroll to see fixed footer</h1>
+    </div>
+
+    <div class="fixed-footer">
+        <div class="footer-container">
+            <button class="footer-item btn-book">
+                <span class="icon-clock"></span>
+                Book a Site Visit
             </button>
-        </header>
-
-        <div class="hero-content">
-            <div class="left-content">
-                <h1 class="title">
-                    <span class="mahindra">Mahindra</span>
-                    <span class="blossom">Blossom</span>
-                </h1>
-                <p class="tagline">HOME OF POSITIVE ENERGY</p>
-                <p class="description">
-                    2, 3 & 4BHK premium homes in<br>Hopefarm Jn., Whitefield,
-                </p>
-                <div class="price-tag">
-                    <span class="amount">₹1.88cr</span>
-                    <span class="text">Onwards</span>
-                </div>
-
-                <ul class="features">
-                    <li>8 Acres | 6 Towers | 750 Units</li>
-                    <li>Pay 10% Now + ₹ 10,999/Month</li>
-                    <li>Abutting Hopefarm metro station</li>
-                    <li>IGBC Gold rated green home</li>
-                    <li>75+ Years of Mahindra Trust</li>
-                </ul>
-            </div>
-
-            <div class="right-content">
-                <img src="Imgs/door-frame.png" alt="Door Image" class="door-image">
-            </div>
+            
+            <a href="tel:+918888888888" class="footer-item phone-section">
+                <span class="icon-phone"></span>
+                +91 8888888888
+            </a>
+            
+            <button class="footer-item btn-download">
+                <span class="icon-download"></span>
+                Download Brochure
+            </button>
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
