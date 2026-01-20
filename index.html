@@ -5,7 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mahindra Blossom - Home of Positive Energy</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -20,14 +23,14 @@
 <body>
     <div class="hero-section">
         <div class="header d-flex justify-content-between align-items-center">
-  <img src="Imgs/logo.png" alt="Logo" class="logo logo-desktop">
-  <img src="Imgs/logo-mobile.png" alt="Logo" class="logo logo-mobile">
+            <img src="Imgs/logo.png" alt="Logo" class="logo logo-desktop">
+            <img src="Imgs/logo-mobile.png" alt="Logo" class="logo logo-mobile">
 
-  <a href="tel:+918888888888" class="btn call-button text-white">
-    <img src="Imgs/phone-call.png" alt="Phone Icon" class="phone-icon">
-    +91 8888888888
-  </a>
-</div>
+            <a href="tel:+918888888888" class="btn call-button text-white">
+                <img src="Imgs/phone-call.png" alt="Phone Icon" class="phone-icon">
+                +91 8888888888
+            </a>
+        </div>
 
         <div class="container hero-container">
             <div class="row d-flex justify-content-center align-items-center min-vh-100">
@@ -56,8 +59,10 @@
                         <li>75+ Years of Mahindra Trust</li>
                     </ul>
                 </div>
-                <div class="col-md-6">
-                    <img src="Imgs/door-frame.png" alt="Door Frame" class="door-image">
+                <div class="col-md-6 door-frame">
+                    <div class="curved-frame">
+                        <img src="Imgs/door-gif.gif" alt="Project Image" class="curved-image">
+                    </div>
                 </div>
             </div>
         </div>
@@ -67,8 +72,8 @@
             <div class="row">
                 <div class="col-md-8">
                     <h1 class="title d-flex justify-content-center align-items-center">
-                        <span class="mahindra" style="font-size: 56px;">About</span>
-                        <span class="text-dark" style="font-size: 56px;">Mahindra Blossom</span>
+                        <span class="mahindra section-title">About</span>
+                        <span class="text-dark section-title">Mahindra Blossom</span>
                     </h1>
                     <div class="tagline" style="font-size: 18px; text-transform: uppercase;">Premium Apartments in
                         Whitefield, Bengaluru</div>
@@ -88,7 +93,8 @@
                             investors.
                             The project blends <b> urban convenience with green living, </b> creating a calm, secure,
                             and
-                            future-ready residential environment.</p>
+                            future-ready residential environment.
+                        </p>
 
                         <p>With excellent connectivity to <b> ITPL, major tech parks, schools, hospitals, shopping hubs,
                                 and
@@ -101,19 +107,21 @@
                                 of a
                                 trusted developer.</b></p>
                     </div>
-                </div>
+                </div> 
                 <div class="col-md-4">
-                    <img src="Imgs/combine-image.png" alt="Mahindra Blossom">
+                    <a href="#features-anchor" class="scroll-trigger">
+                        <img src="Imgs/combine-image.png" alt="Mahindra Blossom" class="img-fluid hover-effect">
+                    </a>
                 </div>
             </div>
             <div class="row">
                 <div class="col-md-4 d-flex align-items-end">
-                    <img src="Imgs/left-img.jpg" alt="Interior View" style="max-width: 250px;">
+                    <img src="Imgs/left-img.jpg" alt="Interior View" id="features-anchor" style="max-width: 250px;">
                 </div>
                 <div class="col-md-8">
                     <div class="title">
-                        <span class="mahindra" style="font-size: 56px;">Features &</span>
-                        <span class="text-dark" style="font-size: 56px;">Highlights</span>
+                        <span class="mahindra section-title">Features &</span>
+                        <span class="text-dark section-title">Highlights</span>
                     </div>
                     <div class="tagline" style="font-size: 20px;">
                         Why Buy a Home at Mahindra Blossom
@@ -166,7 +174,7 @@
     </div>
     <div class="luxury-container">
         <div class="title">
-            <span class="text-white" style="font-size: 56px;">Unlock the Door to Affordable Luxury</span>
+            <span class="text-white section-title">Unlock the Door to Affordable Luxury</span>
         </div>
         <div class="tagline" style="font-size: 20px; color: #fff;">Explore apartment options and pricing details
             tailored to your needs</div>
@@ -206,8 +214,8 @@
     <div class="aminities-container">
         <div class="container">
             <div class="title">
-                <span class="mahindra" style="font-size: 56px;">Amenities</span>
-                <span class="text-dark" style="font-size: 56px;">for Every Age, Every Mood</span>
+                <span class="mahindra section-title">Amenities</span>
+                <span class="text-dark section-title">for Every Age, Every Mood</span>
             </div>
             <div class="tagline" style="font-size: 20px; text-transform: uppercase;">Premium amenities that transform
                 your home into a private retreat.</div>
@@ -271,7 +279,7 @@
         <div class="container">
             <!-- Header -->
             <div class="text-center mb-5">
-                <h1 class="title" style="font-size: 56px; color: #fff;">Thoughtfully Designed Floor Plans</h1>
+                <h1 class="title section-title" style="color: #fff;">Thoughtfully Designed Floor Plans</h1>
                 <p class="tagline" style="color: #fff; font-size: 18px;">SMART LAYOUTS THAT MAXIMIZE SPACE, LIGHT, AND
                     EVERYDAY COMFORT.</p>
                 <img src="Imgs/long flower.png" style="max-width: 1240px;" alt="" class="flower">
@@ -374,11 +382,49 @@
             </div>
         </div>
     </div>
+    <div class="aminities-container py-5">
+        <div class="container text-center mb-4">
+            <div class="title">
+                <span class="text-dark section-title">A 
+                    <span class="mahindra section-title" style="display: inline-block;">Glimpse</span> 
+                    of Life at Mahindra Blossom
+                </span>   
+            </div>  
+            <div class="tagline" style="font-size: 20px; text-transform: uppercase;">
+                View images of homes, amenities, and the surrounding environment.
+            </div>
+            <img src="Imgs/long flower.png" style="max-width: 100%; height: auto;" alt="" class="flower">
+        </div>
+
+        <div class="container-fluid px-0">
+            <div class="owl-carousel owl-theme glimpse-top mb-3">
+                <div class="item"><img src="Imgs/first.png" alt="G1" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/second.jpg" alt="G2" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/third.jpg" alt="G3" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/forth.jpg" alt="G4" class="rounded shadow-sm"></div>
+            </div>
+
+            <div class="owl-carousel owl-theme glimpse-mid mb-3"> 
+                <div class="item"><img src="Imgs/fifth.jpg" alt="G5" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/sixth.jpg" alt="G6" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/seventh.jpg" alt="G7" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/eighth.jpg" alt="G8" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/ninth.png" alt="G9" class="rounded shadow-sm"></div>
+            </div>
+
+            <div class="owl-carousel owl-theme glimpse-bottom">                
+                <div class="item"><img src="Imgs/tenth.jpg" alt="G10" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/eleventh.jpg" alt="G11" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/twelveth.png" alt="G12" class="rounded shadow-sm"></div>
+                <div class="item"><img src="Imgs/first.png" alt="G13" class="rounded shadow-sm"></div> 
+            </div>
+        </div>
+    </div>
     <section class="location-section">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="title" style="font-size: 56px;">A Perfect <span class="mahindra">Location</span></h2>
+                    <h2 class="title section-title">A Perfect <span class="mahindra">Location</span></h2>
                     <p class="tagline" style="font-size: 20px;">Everything you need, just minutes away</p>
                     <img src="Imgs/long flower.png" alt="" class="flower">
 
@@ -423,7 +469,6 @@
             </div>
         </div>
     </section>
-
     <section class="video-section">
         <div class="container">
             <div class="video-container" onclick="playVideo()">
@@ -443,7 +488,6 @@
             </div>
         </div>
     </section>
-
     <footer class="footer-section mb-5">
         <div class="container">
             <div class="footer-links">
@@ -458,19 +502,16 @@
             </div>
         </div>
     </footer>
-
     <div class="whatsapp-btn">
         <a href="https://wa.me/918888888888" target="_blank">
             <img src="Imgs/whatsapp.png" alt="WhatsApp Icon">
         </a>
     </div>
-
     <div class="toupbtn">
         <a href="#top">
             <img src="Imgs/arrowhead-up.png" alt="Back to Top">
         </a>
     </div>
-
     <div class="fixed-footer">
         <div class="footer-container">
             <button class="footer-item btn-book">
@@ -490,7 +531,39 @@
         </div>
     </div>
 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            var commonOptions = {
+                loop: true,
+                margin: 15,
+                nav: false,
+                dots: false,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplaySpeed: 5000, // Slow & smooth for high-level feel
+                slideTransition: 'linear'
+            };
 
+            // TOP: Slides Left
+            $(".glimpse-top").owlCarousel($.extend({}, commonOptions, {
+                responsive: { 0: { items: 2 }, 600: { items: 3 }, 1000: { items: 4 } }
+            }));
+
+            // MIDDLE: Slides Right (RTL mode)
+            $(".glimpse-mid").owlCarousel($.extend({}, commonOptions, {
+                rtl: true, 
+                autoplaySpeed: 6000, // Different speed for parallax effect
+                responsive: { 0: { items: 2 }, 600: { items: 4 }, 1000: { items: 5 } }
+            }));
+
+            // BOTTOM: Slides Left
+            $(".glimpse-bottom").owlCarousel($.extend({}, commonOptions, {
+                responsive: { 0: { items: 2 }, 600: { items: 3 }, 1000: { items: 4 } }
+            }));
+        });
+    </script>
 </body>
 
 </html>

@@ -304,7 +304,7 @@ body {
 .description p {
   font-size: 1rem;
   line-height: 1.8;
-  color: #555;
+  color: #000;
   margin-bottom: 1.2rem;
   text-align: justify;
 }
@@ -332,7 +332,7 @@ body {
 .features li p {
   font-weight: 400;
   font-size: 0.95rem;
-  color: #555;
+  color: #000;
   margin-top: 0.5rem;
   text-transform: none;
   text-align: justify;
@@ -461,7 +461,8 @@ body {
   border-radius: 20px;
   padding: 2.5rem 2rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-  overflow: hidden; /* important */
+  overflow: hidden;
+  /* important */
 }
 
 /* light overlay */
@@ -469,12 +470,13 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, 0.9); /* adjust brightness */
+  background: rgba(255, 255, 255, 0.9);
+  /* adjust brightness */
   z-index: 0;
 }
 
 /* content above overlay */
-.card > * {
+.card>* {
   position: relative;
   z-index: 1;
 }
@@ -1050,7 +1052,7 @@ body {
 
 .location-text {
   font-size: 0.95rem;
-  color: #555;
+  color: #000;
   line-height: 1.6;
 }
 
@@ -1278,16 +1280,18 @@ body {
   position: fixed;
   bottom: 100px;
   right: 80px;
-  border-radius: 50%;
   z-index: 1000;
+  background-color: #fff;
+  border-radius: 50%;
 }
 
 .whatsapp-btn img {
   width: 60px;
   height: 60px;
+  border-radius: 50%;
 }
 
-.toupbtn{
+.toupbtn {
   position: fixed;
   bottom: 50px;
   right: 20px;
@@ -1299,6 +1303,7 @@ body {
   z-index: 1000;
   padding: 10px;
 }
+
 .toupbtn img {
   width: 20px;
   height: 20px;
@@ -1319,34 +1324,35 @@ body {
     display: block;
   }
 
-  .footer-section{
+  .footer-section {
     margin-bottom: 130px !important;
   }
 
-  .whatsapp-btn{
+  .whatsapp-btn {
     bottom: 180px;
   }
 
-  .toupbtn{
+  .toupbtn {
     bottom: 140px;
   }
 }
 
 
-.editimg{
+.editimg {
   max-width: 100%;
   height: 18px;
 }
 
 .price-tag {
-            background: rgba(255, 255, 255, 0.15);
-            border: 1px solid rgba(100, 150, 150, 0.3);
-           padding: 12px 35px;
-            transform: skewX(-10deg);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(100, 150, 150, 0.3);
+  padding: 12px 35px;
+  transform: skewX(-10deg);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 .amount {
   font-size: clamp(24px, 5vw, 28px);
   font-weight: 700;
@@ -1359,35 +1365,105 @@ body {
 }
 
 
-        @media (max-width: 768px) {
-            .price-tag {
-                padding: 1rem 3rem;
-            }
+@media (max-width: 768px) {
+  .price-tag {
+    padding: 1rem 3rem;
+  }
 
-            .amount {
-                font-size: 2.2rem;
-            }
+  .amount {
+    font-size: 2.2rem;
+  }
 
-            .text {
-                font-size: 1.6rem;
-            }
-        }
+  .text {
+    font-size: 1.6rem;
+  }
+}
 
-        @media (max-width: 576px) {
-            .price-tag {
-                padding: 0.8rem 2rem;
-            }
+@media (max-width: 576px) {
+  .price-tag {
+    padding: 0.8rem 2rem;
+  }
 
-            .amount {
-                font-size: 1.8rem;
-            }
+  .amount {
+    font-size: 1.8rem;
+  }
 
-            .text {
-                font-size: 1.3rem;
-            }
-        }
+  .text {
+    font-size: 1.3rem;
+  }
+}
 
-        .flower{
+.flower {
   max-width: 630px;
   width: 100%;
-        }
+}
+
+.glimpse-slider .item img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span {
+  background: #ED3237 !important;
+}
+
+.owl-carousel .owl-stage {
+  transition-timing-function: linear !important;
+}
+
+.owl-carousel .item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.glimpse-mid .item img {
+  height: 280px;
+}
+
+.hover-effect {
+  transition: transform 0.4s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-effect:hover {
+  transform: scale(1.02);
+  filter: brightness(90%);
+}
+
+/* Base style for Laptop/Desktop */
+.section-title {
+  font-size: 56px !important;
+}
+
+/* Responsive adjustment for Mobile (below 768px) */
+@media (max-width: 767px) {
+  .section-title {
+    font-size: 30px !important;
+  }
+}
+
+.door-frame { 
+  max-width: 520px; 
+  margin: 0 auto; 
+}
+
+.curved-frame {
+    width: 100%;
+    height: 100%;
+    background: #e2d6d6;
+    border-radius: 500px 500px 0 0;
+    overflow: hidden;
+    border: 10px solid rgba(255,255,255,0.1);
+}
+
+.curved-image {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover;
+}
