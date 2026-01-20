@@ -1293,14 +1293,13 @@ body {
 
 .toupbtn {
   position: fixed;
-  bottom: 50px;
+  bottom: 20px;
   right: 20px;
-  background-color: #ffffffdd;
-  border: 1px solid #000;
+  background-color: #ffffff;
   color: white;
   border-radius: 50%;
   cursor: pointer;
-  z-index: 1000;
+  z-index: 10000;
   padding: 10px;
 }
 
